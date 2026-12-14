@@ -1,0 +1,43 @@
+{
+  "schema": "reuseproof.policy.v1",
+  "name": "rfc-baseline",
+  "cache": "shared",
+  "storage": {
+    "noStore": "obey",
+    "private": "obey",
+    "authorization": "obey",
+    "heuristicStatuses": "rfc",
+    "cacheMethods": "rfc"
+  },
+  "freshness": {
+    "precedence": "s-maxage-max-age-expires",
+    "sMaxAgeForPrivate": "ignore",
+    "invalidExpires": "stale",
+    "heuristic": "last-modified-10pct",
+    "heuristicFixedSeconds": 3600
+  },
+  "age": {
+    "apparentAge": "clamp-zero",
+    "responseDelay": true,
+    "residentTime": true,
+    "ageHeader": true,
+    "deltaSeconds": "clamp"
+  },
+  "directives": {
+    "noCache": "revalidate",
+    "mustRevalidate": "obey",
+    "stale": "only-when-allowed",
+    "staleWhileRevalidate": "honor"
+  },
+  "request": {
+    "noCache": "revalidate",
+    "maxAge": "obey",
+    "minFresh": "obey",
+    "maxStale": "honor",
+    "freshBoundary": "strict"
+  },
+  "vary": {
+    "match": "all",
+    "star": "never"
+  }
+}

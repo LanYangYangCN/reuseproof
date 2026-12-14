@@ -1,0 +1,7 @@
+{
+  "schema": "reuseproof.policy.v1",
+  "name": "vary.match=case-fold",
+  "vary": {
+    "match": "case-fold"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "stored": {
+    "status": 200,
+    "headers": {
+      "date": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "expires": "Mon, 14 Dec 2026 00:10:00 GMT"
+    },
+    "requestHeaders": {},
+    "requestTime": 1797206400,
+    "responseTime": 1797206400
+  },
+  "request": {
+    "method": "GET",
+    "headers": {}
+  },
+  "now": 1797206410
+}

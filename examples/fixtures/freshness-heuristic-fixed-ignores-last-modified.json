@@ -1,0 +1,8 @@
+{
+  "schema": "reuseproof.policy.v1",
+  "name": "freshness.heuristic=fixed",
+  "freshness": {
+    "heuristic": "fixed",
+    "heuristicFixedSeconds": 3600
+  }
+}

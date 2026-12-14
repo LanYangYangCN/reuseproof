@@ -1,0 +1,7 @@
+{
+  "schema": "reuseproof.policy.v1",
+  "name": "vary.match=none",
+  "vary": {
+    "match": "none"
+  }
+}

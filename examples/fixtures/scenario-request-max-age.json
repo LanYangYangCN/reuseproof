@@ -1,0 +1,19 @@
+{
+  "stored": {
+    "status": 200,
+    "headers": {
+      "date": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "cache-control": "max-age=600"
+    },
+    "requestHeaders": {},
+    "requestTime": 1797206400,
+    "responseTime": 1797206400
+  },
+  "request": {
+    "method": "GET",
+    "headers": {
+      "cache-control": "max-age=50"
+    }
+  },
+  "now": 1797206500
+}

@@ -1,0 +1,8 @@
+{
+  "schema": "reuseproof.policy.v1",
+  "name": "cache=private + sMaxAgeForPrivate=use",
+  "cache": "private",
+  "freshness": {
+    "sMaxAgeForPrivate": "use"
+  }
+}

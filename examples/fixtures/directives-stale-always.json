@@ -1,0 +1,7 @@
+{
+  "schema": "reuseproof.policy.v1",
+  "name": "directives.stale=always",
+  "directives": {
+    "stale": "always"
+  }
+}

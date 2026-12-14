@@ -1,0 +1,7 @@
+{
+  "schema": "reuseproof.policy.v1",
+  "name": "opaque-stale",
+  "directives": {
+    "stale": "opaque"
+  }
+}

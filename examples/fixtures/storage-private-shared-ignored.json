@@ -1,0 +1,7 @@
+{
+  "schema": "reuseproof.policy.v1",
+  "name": "storage.private=ignore (shared)",
+  "storage": {
+    "private": "ignore"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "reuseproof.policy.v1",
+  "name": "freshness.precedence=max-age-s-maxage-expires",
+  "freshness": {
+    "precedence": "max-age-s-maxage-expires"
+  }
+}

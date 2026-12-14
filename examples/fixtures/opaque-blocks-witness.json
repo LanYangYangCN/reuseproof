@@ -1,0 +1,10 @@
+{
+  "schema": "reuseproof.policy.v1",
+  "name": "opaque-blocks-witness",
+  "storage": {
+    "noStore": "ignore"
+  },
+  "freshness": {
+    "precedence": "opaque"
+  }
+}

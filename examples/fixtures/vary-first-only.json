@@ -1,0 +1,7 @@
+{
+  "schema": "reuseproof.policy.v1",
+  "name": "vary.match=first-only",
+  "vary": {
+    "match": "first-only"
+  }
+}

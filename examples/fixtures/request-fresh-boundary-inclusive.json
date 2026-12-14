@@ -1,0 +1,7 @@
+{
+  "schema": "reuseproof.policy.v1",
+  "name": "request.freshBoundary=inclusive",
+  "request": {
+    "freshBoundary": "inclusive"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "reuseproof.policy.v1",
+  "name": "freshness.heuristic=last-modified-50pct",
+  "freshness": {
+    "heuristic": "last-modified-50pct"
+  }
+}

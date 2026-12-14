@@ -1,0 +1,13 @@
+{
+  "schema": "reuseproof.policy.v1",
+  "name": "multi-bug",
+  "storage": {
+    "noStore": "ignore"
+  },
+  "freshness": {
+    "precedence": "expires-max-age"
+  },
+  "vary": {
+    "match": "none"
+  }
+}
